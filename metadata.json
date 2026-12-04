@@ -1,0 +1,8 @@
+{
+  "name": "Smart Vehicle Rental System",
+  "description": "Full-stack rental management and booking application with authentication, user catalog, booking scheduler, and admin operations console backed by rental.db.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
